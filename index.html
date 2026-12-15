@@ -15,7 +15,7 @@
       "jobTitle": "Senior Analytics & Systems Integration Engineer | Multi-Model AI Workflow Architect",
       "telephone": "+1-929-646-2946",
       "email": "ashleeg413@gmail.com",
-      "url": "https://vibrantvas.github.io/portfolio/",
+      "url": "https://vibrantvas.github.io/",
       "jobLocationType": "TELECOMMUTE",
       "address": {
         "@type": "PostalAddress",
@@ -26,7 +26,6 @@
       "sameAs": [
         "https://www.linkedin.com/in/ashmccarty/",
         "https://github.com/vibrantvas",
-        "https://github.com/amccarty-isuite",
         "https://www.credly.com/users/ash-devry",
         "https://www.credential.net/profile/ash-devry/wallet"
       ],
@@ -34,7 +33,7 @@
         {
           "@type": "CollegeOrUniversity",
           "name": "DeVry University",
-          "department": "College of Business & Management"
+          "department": "Bachelor of Science in Technical Management — Concentration in Business Analytics (4.00 GPA, Expected June 2027)"
         },
         {
           "@type": "CollegeOrUniversity",
@@ -45,31 +44,29 @@
           "name": "Calhoun Community College"
         }
       ],
-      "knowsAbout": [
-        "Analytics Engineering",
-        "Systems Integration",
-        "Multi-Model AI Workflow Architecture",
-        "Claude & Claude Code",
-        "OpenAI Codex",
-        "Google Gemini",
-        "Persistent Markdown Context Architecture",
-        "Python",
-        "SQL",
-        "MySQL",
-        "SOQL",
-        "TypeScript",
-        "Salesforce Apex",
-        "ETL/ELT Data Pipelines",
-        "Schema Normalization",
-        "Forensic Data Auditing",
-        "A/B Testing & Experimentation",
-        "Statistical & Risk Analysis",
-        "CI/CD & GitHub Actions"
-      ],
       "award": [
         "Delta Mu Delta Business Honor Society",
         "The National Society of Leadership and Success (NSLS)",
         "4.00 Cumulative GPA"
+      ],
+      "knowsAbout": [
+        "Analytics Engineering",
+        "Systems Integration Architecture",
+        "Multi-Model AI Workflow Engineering",
+        "Claude & Claude Code",
+        "OpenAI Codex",
+        "Google Gemini",
+        "Python",
+        "SQL & MySQL",
+        "SOQL & Apex",
+        "TypeScript (Office Scripts)",
+        "Power Automate",
+        "REST APIs & Webhooks",
+        "Firebase",
+        "A/B Testing & Conversion Optimization",
+        "Forensic Data Auditing",
+        "Schema Normalization",
+        "GitHub Actions CI/CD"
       ]
     }
     </script>
@@ -77,7 +74,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -88,12 +85,10 @@
                     },
                     colors: {
                         exec: {
-                            950: '#060911',
-                            900: '#0D1321',
-                            850: '#131B2E',
-                            800: '#1A243B',
-                            700: '#263554',
-                            gold: '#F59E0B'
+                            950: '#070B14',
+                            900: '#0D1424',
+                            800: '#162038',
+                            700: '#213052',
                         }
                     }
                 }
@@ -101,110 +96,86 @@
         }
     </script>
     <style>
-        .bg-grid {
-            background-image: radial-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px);
-            background-size: 24px 24px;
-        }
         @media print {
-            .no-print { display: none !important; }
             body { background: #ffffff !important; color: #0f172a !important; }
-            .print-card {
-                background: #ffffff !important;
-                color: #0f172a !important;
-                border: 1px solid #cbd5e1 !important;
-                box-shadow: none !important;
-            }
-            .print-dark { color: #0f172a !important; }
-            .print-muted { color: #334155 !important; }
-            .print-badge {
-                background: #f8fafc !important;
-                color: #0f172a !important;
-                border: 1px solid #94a3b8 !important;
-            }
+            .no-print { display: none !important; }
+            .print-card { background: #ffffff !important; border: 1px solid #cbd5e1 !important; color: #0f172a !important; box-shadow: none !important; }
+            .print-text-dark { color: #0f172a !important; }
+            .print-text-muted { color: #475569 !important; }
         }
     </style>
 </head>
-<body class="bg-exec-950 text-slate-100 font-sans antialiased selection:bg-amber-400 selection:text-exec-950 bg-grid">
+<body class="bg-exec-950 text-slate-100 font-sans antialiased selection:bg-amber-400 selection:text-exec-950">
 
     <!-- Toast Notification -->
     <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none no-print">
-        <div class="bg-exec-850 text-white px-5 py-3 rounded-xl shadow-2xl border border-amber-400/70 flex items-center gap-3 text-xs sm:text-sm font-medium">
-            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
-            <span id="toastMessage">Copied to clipboard</span>
+        <div class="bg-amber-400 text-exec-950 px-4 py-2.5 rounded-xl shadow-2xl font-bold text-xs flex items-center gap-2">
+            <span>✓</span>
+            <span id="toastText">Copied to clipboard</span>
         </div>
     </div>
 
-    <!-- Sticky Navigation Bar -->
-    <nav class="sticky top-0 z-40 backdrop-blur-md bg-exec-950/90 border-b border-slate-800/80 no-print">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-exec-900/90 backdrop-blur-md border-b border-slate-800 no-print">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-                <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-amber-400 to-amber-500 text-exec-950 font-mono font-extrabold flex items-center justify-center text-sm shadow">
+                <div class="w-9 h-9 rounded-xl bg-amber-400 text-exec-950 font-mono font-extrabold flex items-center justify-center text-sm shadow">
                     AM
                 </div>
                 <div>
-                    <span class="font-bold text-sm tracking-tight text-white">ASHLEE MCCARTY</span>
-                    <span class="hidden sm:inline mx-2 text-slate-700">|</span>
-                    <span class="hidden sm:inline text-xs font-mono text-amber-400">EXECUTIVE PORTFOLIO</span>
+                    <div class="text-sm font-extrabold tracking-tight text-white">Ashlee McCarty</div>
+                    <div class="text-[11px] font-mono text-slate-400">Savannah, GA (Remote) • Executive Portfolio</div>
                 </div>
             </div>
 
-            <div class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
-                <a href="#case-studies" class="hover:text-amber-400 transition">Case Studies</a>
-                <a href="#tech-stack" class="hover:text-amber-400 transition">Technical Stack</a>
+            <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-300">
+                <a href="#impact" class="hover:text-amber-400 transition">Impact</a>
+                <a href="#projects" class="hover:text-amber-400 transition">Architectures</a>
+                <a href="#stack" class="hover:text-amber-400 transition">Technical Stack</a>
                 <a href="#experience" class="hover:text-amber-400 transition">Experience</a>
-                <a href="#credentials" class="hover:text-amber-400 transition">Education &amp; Certs</a>
-            </div>
+                <a href="#credentials" class="hover:text-amber-400 transition">Credentials</a>
+            </nav>
 
-            <div class="flex items-center gap-2">
-                <button onclick="copySanitizedResume()" class="px-3 py-2 rounded-lg text-xs font-bold bg-amber-400 hover:bg-amber-300 text-exec-950 transition">
+            <div class="flex flex-wrap items-center gap-2">
+                <button onclick="copyATSSummary()" class="px-3 py-1.5 rounded-lg bg-exec-800 hover:bg-exec-700 text-amber-300 border border-amber-400/30 text-xs font-semibold transition">
+                    Copy AI / ATS Summary
+                </button>
+                <button onclick="copySanitizedResume()" class="px-3 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-exec-950 text-xs font-bold transition">
                     Copy Sanitized Resume
                 </button>
-                <button onclick="copyATSSummary()" class="hidden sm:inline-flex px-3 py-2 rounded-lg text-xs font-semibold bg-amber-400/15 hover:bg-amber-400/25 text-amber-300 border border-amber-400/40 transition">
-                    Copy AI/ATS Summary
-                </button>
-                <button onclick="window.print()" class="px-3 py-2 rounded-lg text-xs font-semibold bg-exec-800 hover:bg-exec-700 text-slate-200 border border-slate-700 transition">
+                <button onclick="window.print()" class="px-3 py-1.5 rounded-lg bg-exec-800 hover:bg-exec-700 text-slate-200 border border-slate-700 text-xs font-semibold transition">
                     Print / Save PDF
                 </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12">
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-14">
 
-        <!-- 1. Executive Header & Contact Bar -->
-        <header class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-exec-900 via-exec-900 to-exec-850 border border-slate-800 p-6 sm:p-10 shadow-2xl print-card">
-            <div class="absolute top-0 right-0 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none no-print"></div>
+        <!-- HERO SECTION -->
+        <section class="bg-exec-900 border border-slate-800 rounded-2xl p-6 sm:p-10 shadow-2xl relative overflow-hidden print-card">
+            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-amber-400 via-sky-400 to-emerald-400"></div>
 
-            <div class="relative z-10 flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-8">
                 <div class="space-y-4 max-w-3xl">
-                    <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-amber-400/10 border border-amber-400/30 text-xs font-mono text-amber-300 print-badge">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                        <span>SAVANNAH, GA (REMOTE) • ANALYTICS ENGINEERING, DATA INTEGRITY &amp; AI WORKFLOWS</span>
-                    </div>
-
-                    <div>
-                        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white print-dark">Ashlee McCarty</h1>
-                        <p class="mt-2 text-base sm:text-xl font-semibold text-amber-400 print-dark">
-                            Senior Analytics &amp; Systems Integration Engineer | Multi-Model AI Workflow Architect
-                        </p>
-                    </div>
-
-                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed print-muted">
-                        Seasoned systems builder combining <strong class="text-white print-dark">15+ years of technical management</strong>, <strong class="text-white print-dark">20+ years of operational leadership</strong>, and a <strong class="text-white print-dark">4.00 GPA B.S. in Technical Management &amp; Business Analytics (June 2027)</strong>. I design resilient enterprise data pipelines, enforce schema and data integrity across complex systems, run controlled A/B experiments, and orchestrate multi-model AI workflows across <strong class="text-amber-300 print-dark">Claude &amp; Claude Code</strong>, <strong class="text-amber-300 print-dark">OpenAI Codex</strong>, and <strong class="text-amber-300 print-dark">Google Gemini</strong> to eliminate manual bottlenecks and catch six-figure discrepancies before submission.
-                    </p>
-
-                    <!-- Direct Contact Info -->
-                    <div class="pt-1 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm font-mono text-slate-300 print-muted">
-                        <span class="flex items-center gap-1.5">
-                            <span class="text-amber-400">📍</span> Savannah, GA (Remote)
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-mono font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                            100% REMOTE READY • SAVANNAH, GA
                         </span>
-                        <a href="tel:9296462946" class="hover:text-amber-400 transition flex items-center gap-1.5">
-                            <span class="text-amber-400">📞</span> (929) 646-2946
-                        </a>
-                        <a href="mailto:ashleeg413@gmail.com" class="hover:text-amber-400 transition flex items-center gap-1.5">
-                            <span class="text-amber-400">✉️</span> ashleeg413@gmail.com
-                        </a>
+                        <span class="px-2.5 py-1 rounded-md text-xs font-mono font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30">
+                            4.00 GPA • DELTA MU DELTA HONOR SOCIETY
+                        </span>
                     </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white print-text-dark leading-tight">
+                        Ashlee McCarty
+                    </h1>
+                    <p class="text-base sm:text-xl font-semibold text-amber-400">
+                        Senior Analytics &amp; Systems Integration Engineer • Multi-Model AI Workflow Architect
+                    </p>
+                    <p class="text-sm sm:text-base text-slate-300 print-text-muted leading-relaxed">
+                        Bridging <strong class="text-white print-text-dark">15+ years of technical systems management</strong> and <strong class="text-white print-text-dark">20+ years of operational leadership</strong> with a <strong class="text-white print-text-dark">B.S. in Technical Management &amp; Business Analytics (4.00 GPA, June 2027)</strong>. I architect deterministic data pipelines, enforce cross-system schema integrity, run disciplined A/B experimentation, and deploy production multi-model AI workflows (<span class="text-sky-300 font-medium">Claude &amp; Claude Code</span>, <span class="text-sky-300 font-medium">OpenAI Codex</span>, and <span class="text-sky-300 font-medium">Google Gemini</span>) that eliminate manual bottlenecks and prevent six-figure operational errors.
+                    </p>
 
                     <!-- Direct Clickable Profile Badges -->
                     <div class="pt-2 flex flex-wrap gap-2.5 no-print">
@@ -212,349 +183,263 @@
                             <span>LinkedIn</span><span class="text-amber-400">↗</span>
                         </a>
                         <a href="https://github.com/vibrantvas" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-exec-800 hover:bg-exec-700 text-white text-xs font-semibold border border-slate-700 hover:border-amber-400/50 transition flex items-center gap-1.5">
-                            <span>GitHub (Personal)</span><span class="text-amber-400">↗</span>
-                        </a>
-                        <a href="https://github.com/amccarty-isuite" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-exec-800 hover:bg-exec-700 text-white text-xs font-semibold border border-slate-700 hover:border-amber-400/50 transition flex items-center gap-1.5">
-                            <span>GitHub (Integration Projects)</span><span class="text-amber-400">↗</span>
+                            <span>GitHub (@vibrantvas)</span><span class="text-amber-400">↗</span>
                         </a>
                         <a href="https://www.credly.com/users/ash-devry" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-exec-800 hover:bg-exec-700 text-white text-xs font-semibold border border-slate-700 hover:border-amber-400/50 transition flex items-center gap-1.5">
                             <span>Credly</span><span class="text-amber-400">↗</span>
                         </a>
                         <a href="https://www.credential.net/profile/ash-devry/wallet" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-exec-800 hover:bg-exec-700 text-white text-xs font-semibold border border-slate-700 hover:border-amber-400/50 transition flex items-center gap-1.5">
-                            <span>Credential.net</span><span class="text-amber-400">↗</span>
+                            <span>Accredible Wallet</span><span class="text-amber-400">↗</span>
                         </a>
                     </div>
                 </div>
 
-                <!-- Header Action Panel -->
-                <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 no-print">
-                    <button onclick="copySanitizedResume()" class="px-4 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-exec-950 font-bold text-xs sm:text-sm transition shadow-lg flex items-center justify-center gap-2">
-                        <span>Copy Sanitized Resume</span>
-                    </button>
-                    <button onclick="copyATSSummary()" class="px-4 py-3 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 text-amber-300 font-semibold text-xs sm:text-sm border border-amber-400/40 transition flex items-center justify-center gap-2">
-                        <span>Copy AI/ATS Summary</span>
-                    </button>
-                    <button onclick="window.print()" class="px-4 py-3 rounded-xl bg-exec-800 hover:bg-exec-700 text-slate-200 font-semibold text-xs sm:text-sm border border-slate-700 transition flex items-center justify-center gap-2">
-                        <span>Print / Save PDF</span>
-                    </button>
+                <!-- Direct Contact Card -->
+                <div class="bg-exec-950/90 border border-slate-800 rounded-xl p-5 space-y-3 min-w-[260px] print-card">
+                    <div class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold">Direct Contact</div>
+                    <div class="space-y-2 text-xs sm:text-sm">
+                        <div>
+                            <div class="text-slate-400 text-[11px] font-mono">EMAIL</div>
+                            <a href="mailto:ashleeg413@gmail.com" class="text-white hover:text-amber-400 font-semibold transition">ashleeg413@gmail.com</a>
+                        </div>
+                        <div>
+                            <div class="text-slate-400 text-[11px] font-mono">PHONE</div>
+                            <a href="tel:+19296462946" class="text-white hover:text-amber-400 font-semibold transition">(929) 646-2946</a>
+                        </div>
+                        <div>
+                            <div class="text-slate-400 text-[11px] font-mono">LOCATION &amp; WORK MODE</div>
+                            <div class="text-slate-200 font-medium">Savannah, GA • Remote</div>
+                        </div>
+                        <div>
+                            <div class="text-slate-400 text-[11px] font-mono">PORTFOLIO URL</div>
+                            <div class="text-emerald-400 font-mono text-xs break-all">https://vibrantvas.github.io/</div>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </header>
-
-        <!-- 2. Impact KPI Ribbon -->
-        <section aria-label="Impact KPI Ribbon" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
-                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono print-dark">20+ / 15+ Yrs</div>
-                <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-200 print-dark">Ops Leadership / Tech Mgmt</div>
-                <p class="mt-1.5 text-xs text-slate-400 print-muted">Enterprise systems integration, P&amp;L ownership &amp; multi-model AI</p>
-            </div>
-            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
-                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono print-dark">~98%</div>
-                <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-200 print-dark">Test Coverage &amp; CI/CD</div>
-                <p class="mt-1.5 text-xs text-slate-400 print-muted">GitHub Actions CI, SQL validation queries &amp; release-tagged rollbacks</p>
-            </div>
-            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
-                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono print-dark">6-Figure</div>
-                <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-200 print-dark">Shortfall Caught via Audit</div>
-                <p class="mt-1.5 text-xs text-slate-400 print-muted">Pre-submission forensic reconciliation &amp; negative-value formula fix</p>
-            </div>
-            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
-                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono print-dark">4.00 / 4.00</div>
-                <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-200 print-dark">B.S. Business Analytics GPA</div>
-                <p class="mt-1.5 text-xs text-slate-400 print-muted">Delta Mu Delta Business Honor Society &amp; NSLS (Expected June 2027)</p>
             </div>
         </section>
 
-        <!-- 3. Interactive Engineering Case Studies -->
-        <section id="case-studies" class="space-y-6">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <!-- KEY IMPACT METRICS -->
+        <section id="impact" class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono">~98%</div>
+                <div class="text-xs sm:text-sm font-bold text-white print-text-dark mt-1">Production Test Coverage</div>
+                <p class="text-xs text-slate-400 mt-1">CI/CD-validated Apex &amp; TypeScript data sync with release-tagged rollback plans.</p>
+            </div>
+            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono">6-Figure</div>
+                <div class="text-xs sm:text-sm font-bold text-white print-text-dark mt-1">Scope Shortfall Caught</div>
+                <p class="text-xs text-slate-400 mt-1">Forensic reconciliation across 7 linked workbooks &amp; 1,828 standardized named ranges.</p>
+            </div>
+            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                <div class="text-2xl sm:text-3xl font-extrabold text-sky-400 font-mono">60–80%</div>
+                <div class="text-xs sm:text-sm font-bold text-white print-text-dark mt-1">Manual Overhead Cut</div>
+                <p class="text-xs text-slate-400 mt-1">Automated Python, REST API, Firebase, and Apps Script reporting across 50+ accounts.</p>
+            </div>
+            <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                <div class="text-2xl sm:text-3xl font-extrabold text-purple-400 font-mono">+30–45%</div>
+                <div class="text-xs sm:text-sm font-bold text-white print-text-dark mt-1">A/B Experimentation Lift</div>
+                <p class="text-xs text-slate-400 mt-1">Measured engagement, lead conversion, and organic traffic gains across federal &amp; private accounts.</p>
+            </div>
+        </section>
+
+        <!-- SANITIZED ARCHITECTURE CASE STUDIES -->
+        <section id="projects" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div>
-                    <span class="text-xs font-mono font-semibold uppercase tracking-widest text-amber-400">Architecture &amp; Verified Execution</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 print-dark">Interactive Engineering Case Studies</h2>
+                    <span class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold">Sanitized Engineering Case Studies</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white print-text-dark mt-1">Production Architectures &amp; Analytical Systems</h2>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Client-anonymized architectural patterns. Click any case study to inspect the 4-stage data flow and validation gates.</p>
                 </div>
 
-                <!-- Category Filter Tabs -->
-                <div class="flex flex-wrap gap-2 no-print" role="tablist" aria-label="Filter engineering case studies">
-                    <button onclick="filterCases('all')" data-case-filter="all" class="case-filter-btn px-3 py-2 rounded-lg text-xs font-bold bg-amber-400 text-exec-950 transition">
-                        All (6)
-                    </button>
-                    <button onclick="filterCases('pipelines')" data-case-filter="pipelines" class="case-filter-btn px-3 py-2 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">
-                        Data Pipelines
-                    </button>
-                    <button onclick="filterCases('qa')" data-case-filter="qa" class="case-filter-btn px-3 py-2 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">
-                        Forensic QA &amp; Schema
-                    </button>
-                    <button onclick="filterCases('analytics')" data-case-filter="analytics" class="case-filter-btn px-3 py-2 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">
-                        Experimentation &amp; Analytics
-                    </button>
-                    <button onclick="filterCases('ai')" data-case-filter="ai" class="case-filter-btn px-3 py-2 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">
-                        Multi-Model AI
-                    </button>
+                <div class="flex flex-wrap gap-2 no-print" id="caseFilters">
+                    <button onclick="filterCases('all')" data-filter="all" class="case-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-exec-950 transition">All (6)</button>
+                    <button onclick="filterCases('pipelines')" data-filter="pipelines" class="case-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">Data Pipelines</button>
+                    <button onclick="filterCases('ai')" data-filter="ai" class="case-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">Multi-Model AI</button>
+                    <button onclick="filterCases('auditing')" data-filter="auditing" class="case-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">Forensic Auditing</button>
+                    <button onclick="filterCases('analytics')" data-filter="analytics" class="case-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition">Experimentation &amp; BI</button>
                 </div>
             </div>
 
-            <div id="casesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            <div id="casesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
         </section>
 
-        <!-- 4. Filterable Technical Stack Matrix -->
-        <section id="tech-stack" class="bg-exec-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6 print-card">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <!-- FILTERABLE TECHNICAL STACK -->
+        <section id="stack" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div>
-                    <span class="text-xs font-mono font-semibold uppercase tracking-widest text-amber-400">Production Capabilities</span>
-                    <h2 class="text-2xl font-bold text-white mt-1 print-dark">Technical Stack Matrix</h2>
+                    <span class="text-xs font-mono uppercase tracking-wider text-sky-400 font-bold">Core Competencies</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white print-text-dark mt-1">Technical &amp; Analytical Stack</h2>
                 </div>
 
-                <div class="flex flex-wrap gap-2 no-print" role="tablist" aria-label="Filter technical stack">
-                    <button onclick="filterStack('all')" data-stack-filter="all" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-exec-950 transition">
-                        All Domains
-                    </button>
-                    <button onclick="filterStack('languages')" data-stack-filter="languages" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-850 text-slate-300 border border-slate-700 hover:border-amber-400/50 transition">
-                        Languages &amp; Querying
-                    </button>
-                    <button onclick="filterStack('data')" data-stack-filter="data" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-850 text-slate-300 border border-slate-700 hover:border-amber-400/50 transition">
-                        Data Engineering &amp; Integration
-                    </button>
-                    <button onclick="filterStack('analytics')" data-stack-filter="analytics" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-850 text-slate-300 border border-slate-700 hover:border-amber-400/50 transition">
-                        Analytics &amp; Experimentation
-                    </button>
-                    <button onclick="filterStack('ai')" data-stack-filter="ai" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-850 text-slate-300 border border-slate-700 hover:border-amber-400/50 transition">
-                        Multi-Model AI &amp; DevOps
-                    </button>
+                <div class="flex flex-wrap gap-2 no-print" id="stackFilters">
+                    <button onclick="filterStack('all')" data-stack="all" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-sky-400 text-exec-950 transition">All Domains</button>
+                    <button onclick="filterStack('languages')" data-stack="languages" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-sky-400/50 transition">Languages &amp; SQL</button>
+                    <button onclick="filterStack('pipelines')" data-stack="pipelines" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-sky-400/50 transition">Pipelines &amp; APIs</button>
+                    <button onclick="filterStack('ai')" data-stack="ai" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-sky-400/50 transition">AI &amp; DevOps</button>
+                    <button onclick="filterStack('analytics')" data-stack="analytics" class="stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-sky-400/50 transition">Analytics &amp; BI</button>
                 </div>
             </div>
 
-            <div id="stackGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+            <div id="stackGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
         </section>
 
-        <!-- 5. Career Timeline -->
+        <!-- PROFESSIONAL EXPERIENCE -->
         <section id="experience" class="space-y-6">
             <div>
-                <span class="text-xs font-mono font-semibold uppercase tracking-widest text-amber-400">Career Progression</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 print-dark">Professional Experience</h2>
+                <span class="text-xs font-mono uppercase tracking-wider text-emerald-400 font-bold">Career Trajectory</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white print-text-dark mt-1">Experience Highlights</h2>
             </div>
 
             <div class="space-y-4">
-                <!-- iSuite, LLC -->
                 <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 print-card">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                         <div>
-                            <h3 class="text-lg font-bold text-white print-dark">Systems Integration &amp; AI Workflow Specialist <span class="text-sm font-normal text-slate-400">(Estimating Support Specialist)</span></h3>
-                            <div class="text-sm font-semibold text-amber-400 print-dark">iSuite, LLC • Commercial Mechanical &amp; Construction Sector • Remote</div>
+                            <h3 class="text-lg font-bold text-white print-text-dark">Systems Integration &amp; AI Workflow Specialist</h3>
+                            <div class="text-sm font-semibold text-amber-400">iSuite, LLC • Remote / Georgia</div>
                         </div>
-                        <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30 w-fit print-badge">
-                            Mar 2026 – Present
-                        </span>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-exec-800 text-slate-300 border border-slate-700 w-fit">Mar 2026 – Present</span>
                     </div>
-                    <ul class="mt-4 space-y-2 text-sm text-slate-300 list-disc pl-5 print-muted">
-                        <li><strong>Enterprise Spreadsheet-to-CRM Data Pipeline:</strong> Architected and deployed an automated pipeline syncing structured cloud estimating datasets into enterprise CRM opportunities using TypeScript (Office Scripts), Apex, Power Automate, and custom JSON payloads; shipped with ~98% Apex test coverage, GitHub Actions CI/CD, SQL validation queries, sandbox test plans, and release-tagged rollback workflows.</li>
-                        <li><strong>Pre-Cutover Security &amp; Governance Discovery:</strong> Authored a cross-tenant integration discovery brief prior to production cutover, uncovering a misconfigured test-bypass permission rule silently disabling a live production automation flow.</li>
-                        <li><strong>Multi-Model AI Schema &amp; Specification Engines:</strong> Built an adapter-based bid-form automation pipeline (Claude Code, OpenAI Codex) anchored on a normalized 4-tier composite join key with strict isolation between internal cost/margin data and client-facing pricing, alongside a Python + AI pipeline (Claude, OpenAI Codex, Google Gemini) converting unstructured technical specification documents into structured analytical matrices backed by a persistent Markdown project-context architecture.</li>
-                        <li><strong>Forensic Workbook Reconciliation &amp; XML-Level Repair:</strong> Executed cross-workbook forensic reconciliation across seven commercial mechanical bid datasets (10-step cell-level migration), surfacing a six-figure scope shortfall and a formula bug generating invalid negative values prior to submission; standardized a 63-tab workbook architecture (1,800+ hierarchical named ranges across three legacy project datasets) and repaired frozen lookup regressions via direct XML-level edits under Git version control.</li>
+                    <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-300 print-text-muted list-disc pl-5 leading-relaxed">
+                        <li>Architected and deployed an end-to-end production data pipeline syncing cloud-hosted estimating datasets into enterprise CRM opportunities via TypeScript (Office Scripts), Apex, Power Automate, and JSON payloads (~98% Apex test coverage, GitHub Actions CI, SQL validation queries, release-tagged rollback plans).</li>
+                        <li>Authored a cross-tenant Integration Discovery Brief prior to cutover, identifying a permanently assigned test-bypass permission set silently disabling a live production automation flow.</li>
+                        <li>Designed a normalized 4-tier composite join key and adapter-based multi-model AI workflow (Claude Code &amp; OpenAI Codex) enforcing strict output isolation between internal cost structures and external partner schemas.</li>
+                        <li>Executed cross-workbook forensic reconciliation across seven linked estimating workbooks (10-step cell-level migration), surfacing a six-figure scope shortfall and an invalid negative-value formula bug prior to submission.</li>
+                        <li>Standardized a 63-tab workbook data model (~1,828 named ranges) and repaired a frozen lookup regression via direct XML-level edits under Git version control; built Python/agentic specification matrix workflows (Claude Code, Codex, Gemini) backed by a persistent <code>CLAUDE.md</code> context architecture.</li>
                     </ul>
                 </div>
 
-                <!-- Vibrant Virtual Assistant Services, LLC -->
                 <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 print-card">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                         <div>
-                            <h3 class="text-lg font-bold text-white print-dark">Technical Founder &amp; CEO</h3>
-                            <div class="text-sm font-semibold text-amber-400 print-dark">Vibrant Virtual Assistant Services, LLC • Multi-Industry Digital &amp; SaaS Operations • Remote</div>
+                            <h3 class="text-lg font-bold text-white print-text-dark">Technical Founder &amp; CEO</h3>
+                            <div class="text-sm font-semibold text-amber-400">Vibrant Virtual Assistant Services, LLC • Remote</div>
                         </div>
-                        <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-exec-800 text-slate-300 border border-slate-700 w-fit print-badge">
-                            2015 – Jun 2026
-                        </span>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-exec-800 text-slate-300 border border-slate-700 w-fit">2015 – Jun 2026</span>
                     </div>
-                    <ul class="mt-4 space-y-2 text-sm text-slate-300 list-disc pl-5 print-muted">
-                        <li><strong>Full-Stack Telemetry &amp; Automated Reporting Dashboards:</strong> Built custom Firebase data applications and automated Python/REST API reporting dashboards across 50+ client accounts, cutting operational overhead by 60–80%.</li>
-                        <li><strong>Web Analytics &amp; Conversion Optimization:</strong> Deployed GA4 and Tag Manager telemetry across 30+ websites, delivering data-driven funnel optimizations that lifted client conversion rates by 25–40%.</li>
-                        <li><strong>QA Governance &amp; Technical Mentorship:</strong> Compressed client onboarding from 6 weeks to 2 weeks with 98% retention; mentored 25+ technical specialists in Python, REST APIs, and workflow automation while directing P&amp;L financial modeling.</li>
+                    <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-300 print-text-muted list-disc pl-5 leading-relaxed">
+                        <li>Built custom Firebase applications and automated reporting dashboards using Python, REST APIs, and the Google Sheets API; architected workflow automations across 50+ client accounts cutting operational overhead by 60–80%.</li>
+                        <li>Implemented GA4 and Tag Manager telemetry across 30+ websites, lifting client conversion rates by 25–40%; mentored 25+ technical specialists while managing full P&amp;L financial modeling and achieving 98% client retention.</li>
                     </ul>
                 </div>
 
-                <!-- Boutique Legal Practice -->
-                <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 print-card">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
-                        <div>
-                            <h3 class="text-lg font-bold text-white print-dark">Technical Web &amp; Growth Analytics Consultant</h3>
-                            <div class="text-sm font-semibold text-amber-400 print-dark">Boutique Legal Practice • Remote</div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="text-base font-bold text-white print-text-dark">Technical Operations Manager &amp; Developer Mentor</h3>
+                            <span class="text-[11px] font-mono text-slate-400">2020 – 2023</span>
                         </div>
-                        <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-exec-800 text-slate-300 border border-slate-700 w-fit print-badge">
-                            2025 – 2026
-                        </span>
+                        <div class="text-xs font-semibold text-sky-400 mt-0.5">Heart, Soul, Hustle • Remote</div>
+                        <p class="text-xs text-slate-300 print-text-muted mt-3 leading-relaxed">
+                            Led full-stack platform implementation for a 500+ member digital community integrating front-end interfaces with MySQL/PHP backends (+40% UX engagement); built Python/webhook automations and API integration guides driving +25–50% campaign performance gains.
+                        </p>
                     </div>
-                    <ul class="mt-4 space-y-2 text-sm text-slate-300 list-disc pl-5 print-muted">
-                        <li><strong>Experimentation &amp; Funnel Telemetry:</strong> Engineered HTML/CSS/JavaScript landing pages with controlled A/B testing (+35% lead generation, -28% bounce rate) integrated with GA4, Tag Manager, HubSpot CRM, and email API behavioral segmentation.</li>
-                        <li><strong>Reliability &amp; Compliance:</strong> Deployed a secure client portal cutting administrative overhead by 45% while maintaining 99.9% uptime, automated backups, and HIPAA compliance.</li>
-                    </ul>
-                </div>
 
-                <!-- Digital Education & Membership Platform -->
-                <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 print-card">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
-                        <div>
-                            <h3 class="text-lg font-bold text-white print-dark">Technical Operations Manager &amp; Developer Mentor</h3>
-                            <div class="text-sm font-semibold text-amber-400 print-dark">Digital Education &amp; Membership Platform • Remote</div>
+                    <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="text-base font-bold text-white print-text-dark">Analytics &amp; Digital Strategy Specialist</h3>
+                            <span class="text-[11px] font-mono text-slate-400">2021 – 2022</span>
                         </div>
-                        <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-exec-800 text-slate-300 border border-slate-700 w-fit print-badge">
-                            Aug 2020 – Aug 2023
-                        </span>
+                        <div class="text-xs font-semibold text-sky-400 mt-0.5">Federal Contracting Digital Operations • Remote</div>
+                        <p class="text-xs text-slate-300 print-text-muted mt-3 leading-relaxed">
+                            Built custom Apps Script telemetry pipelines across 9 federal contracts (cutting manual reporting time by 80%) and executed structured A/B testing protocols yielding +30% engagement and +35–45% organic traffic growth under federal compliance standards.
+                        </p>
                     </div>
-                    <ul class="mt-4 space-y-2 text-sm text-slate-300 list-disc pl-5 print-muted">
-                        <li><strong>Full-Stack Platform &amp; Database Engineering:</strong> Led technical architecture for a 500+ member platform integrating front-end user interfaces with MySQL/PHP backends (+40% UX engagement metrics).</li>
-                        <li><strong>API Integration &amp; Mentorship:</strong> Built Python/webhook automation pipelines, authored advertising API integration guides driving 25–50% campaign performance gains, and mentored 8 technical specialists.</li>
-                    </ul>
-                </div>
 
-                <!-- Federal Government Contracting Program -->
-                <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 print-card">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
-                        <div>
-                            <h3 class="text-lg font-bold text-white print-dark">Analytics &amp; Digital Strategy Specialist</h3>
-                            <div class="text-sm font-semibold text-amber-400 print-dark">Federal Government Contracting Program • Remote</div>
+                    <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="text-base font-bold text-white print-text-dark">Technical Web &amp; Growth Analytics Consultant</h3>
+                            <span class="text-[11px] font-mono text-slate-400">2025 – 2026</span>
                         </div>
-                        <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-exec-800 text-slate-300 border border-slate-700 w-fit print-badge">
-                            Jun 2021 – Oct 2022
-                        </span>
+                        <div class="text-xs font-semibold text-sky-400 mt-0.5">Legal Practice Growth Consulting • Remote</div>
+                        <p class="text-xs text-slate-300 print-text-muted mt-3 leading-relaxed">
+                            Engineered conversion-tested landing pages (+35% lead generation, -28% bounce rate) with GA4, Tag Manager, HubSpot CRM, and behavioral email API segmentation; deployed a HIPAA-compliant client portal reducing administrative overhead by 45% at 99.9% uptime.
+                        </p>
                     </div>
-                    <ul class="mt-4 space-y-2 text-sm text-slate-300 list-disc pl-5 print-muted">
-                        <li><strong>Automated Reporting Across 9 Federal Contracts:</strong> Built custom Apps Script automated reporting pipelines for real-time tracking across 9 federal contracts, cutting manual reporting time by 80% while maintaining federal compliance guidelines.</li>
-                        <li><strong>Controlled A/B Experimentation:</strong> Executed structured A/B testing protocols across timing, formats, and audience segments, lifting engagement by 30% and organic traffic by 35–45%.</li>
-                    </ul>
-                </div>
 
-                <!-- Prior Industrial Operations & Systems Analysis -->
-                <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 print-card">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
-                        <div>
-                            <h3 class="text-lg font-bold text-white print-dark">Prior Industrial Operations &amp; Systems Analysis</h3>
-                            <div class="text-sm font-semibold text-amber-400 print-dark">Nucor Steel • Yale Carolinas • WingFan LP • All American Forklift &amp; Hydraulics</div>
+                    <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 print-card">
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="text-base font-bold text-white print-text-dark">Industrial Operations &amp; Systems Analysis</h3>
+                            <span class="text-[11px] font-mono text-slate-400">Early Career</span>
                         </div>
-                        <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-exec-800 text-slate-300 border border-slate-700 w-fit print-badge">
-                            Foundational Career
-                        </span>
+                        <div class="text-xs font-semibold text-sky-400 mt-0.5">Manufacturing &amp; Industrial Service Organizations</div>
+                        <p class="text-xs text-slate-300 print-text-muted mt-3 leading-relaxed">
+                            Managed enterprise database operations, AutoCAD safety layouts, Excel financial tracking systems, and operational controls across manufacturing and service teams (supervising up to 15 staff, managing $50K+ monthly gross profit operations, and reducing AR aging from 90–120+ days to 30–60 days).
+                        </p>
                     </div>
-                    <ul class="mt-4 space-y-2 text-sm text-slate-300 list-disc pl-5 print-muted">
-                        <li>Directed enterprise inventory/warranty database operations, AutoCAD safety layouts, Excel tracking systems, and financial/operational controls across manufacturing and industrial service teams (supervising up to 15 professionals, managing $50K+/mo gross profit operations, and compressing accounts receivable aging from 90–120+ days to 30–60 days).</li>
-                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- 6. Verified Education & Credentials -->
-        <section id="credentials" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            <div class="lg:col-span-2 bg-exec-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-5 print-card">
-                <div>
-                    <span class="text-xs font-mono font-semibold uppercase tracking-widest text-amber-400">Academic Rigor</span>
-                    <h2 class="text-2xl font-bold text-white mt-1 print-dark">Education &amp; Honor Societies</h2>
-                </div>
+        <!-- EDUCATION & CREDENTIALS -->
+        <section id="credentials" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 space-y-4 print-card">
+                <span class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold">Academic Foundation</span>
+                <h2 class="text-xl font-extrabold text-white print-text-dark">Education &amp; Honor Societies</h2>
 
-                <div class="p-5 rounded-xl bg-exec-850 border border-slate-700/80 space-y-3 print-card">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                        <div>
-                            <h3 class="text-lg font-bold text-white print-dark">Bachelor of Science in Technical Management</h3>
-                            <p class="text-sm font-medium text-amber-300 print-dark">Concentration in Business Analytics • DeVry University (Expected June 2027)</p>
-                        </div>
-                        <span class="px-3 py-1 rounded-lg bg-amber-400 text-exec-950 font-mono font-extrabold text-sm w-fit">
-                            GPA: 4.00 / 4.00
-                        </span>
+                <div class="p-4 rounded-xl bg-exec-950/80 border border-amber-400/30 space-y-2 print-card">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="font-bold text-white print-text-dark text-sm sm:text-base">Bachelor of Science in Technical Management</div>
+                        <span class="px-2.5 py-0.5 rounded text-xs font-mono font-bold bg-amber-400 text-exec-950">4.00 GPA</span>
                     </div>
-
-                    <div class="flex flex-wrap gap-2 pt-1">
-                        <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30 print-badge">
-                            ★ Delta Mu Delta Business Honor Society
-                        </span>
-                        <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30 print-badge">
-                            ★ The National Society of Leadership and Success (NSLS)
-                        </span>
+                    <div class="text-xs font-semibold text-amber-300">Concentration in Business Analytics • DeVry University (Expected June 2027)</div>
+                    <div class="text-xs text-slate-300 print-text-muted">
+                        <strong>Honors:</strong> Delta Mu Delta Business Honor Society • The National Society of Leadership and Success (NSLS)
                     </div>
-
-                    <div class="pt-2">
-                        <div class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 mb-2">Completed Analytics &amp; Systems Coursework (All A's)</div>
-                        <div class="flex flex-wrap gap-1.5 text-xs text-slate-200 print-muted">
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">BI Databases (BIAM 410)</span>
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">Visualization &amp; Predictive Analytics (BIAM 430)</span>
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">Applied Business Analytics (BIAM 400)</span>
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">Statistics for Decision-Making (MATH 221)</span>
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">Risk Analysis (BUSN 340)</span>
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">Managerial Business Analytics (BIAM 300)</span>
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">Data Analysis w/ Spreadsheets (BIS 155)</span>
-                            <span class="px-2.5 py-1 rounded bg-exec-900 border border-slate-700 print-badge">Project Management (PROJ 404)</span>
-                        </div>
+                    <div class="text-xs text-slate-400 leading-relaxed">
+                        <strong>Relevant Coursework (All A's):</strong> Business Intelligence Databases (BIAM 410), Visualization &amp; Predictive Analytics (BIAM 430), Applied Business Analytics (BIAM 400), Statistics for Decision-Making (MATH 221), Risk Analysis (BUSN 340), Managerial Business Analytics (BIAM 300), Data Analysis with Spreadsheets (BIS 155), Project Management (PROJ 404).
                     </div>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                    <div class="p-4 rounded-xl bg-exec-850/60 border border-slate-800 print-card">
-                        <div class="font-bold text-white print-dark">York Technical College</div>
-                        <div class="text-xs text-slate-400 mt-1 print-muted">Business Management Certificate — Operations, Financial Analysis &amp; Quality Assurance</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">Business Management Certificate</div>
+                        <div class="text-slate-400 mt-0.5">York Technical College</div>
                     </div>
-                    <div class="p-4 rounded-xl bg-exec-850/60 border border-slate-800 print-card">
-                        <div class="font-bold text-white print-dark">Calhoun Community College</div>
-                        <div class="text-xs text-slate-400 mt-1 print-muted">Business Administration, Accounting, CAD &amp; Technical Drafting Coursework</div>
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">Business Admin &amp; Accounting</div>
+                        <div class="text-slate-400 mt-0.5">Calhoun Community College (CAD, Drafting, Accounting)</div>
                     </div>
                 </div>
             </div>
 
-            <!-- Verified Certifications -->
-            <div class="bg-exec-900 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6 print-card">
-                <div class="space-y-4">
-                    <div>
-                        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-amber-400">Verified Credentials</span>
-                        <h2 class="text-2xl font-bold text-white mt-1 print-dark">Certifications</h2>
-                    </div>
+            <div class="bg-exec-900 border border-slate-800 rounded-xl p-6 space-y-4 print-card">
+                <span class="text-xs font-mono uppercase tracking-wider text-emerald-400 font-bold">Verified Credentials</span>
+                <h2 class="text-xl font-extrabold text-white print-text-dark">Certifications &amp; Digital Badges</h2>
 
-                    <ul class="space-y-3 text-sm">
-                        <li class="flex items-start gap-2.5">
-                            <span class="text-amber-400 font-bold mt-0.5">✓</span>
-                            <div>
-                                <div class="font-semibold text-white print-dark">Google Analytics Certified (GA4)</div>
-                                <div class="text-xs text-slate-400 print-muted">Event Telemetry &amp; Funnel Attribution</div>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-2.5">
-                            <span class="text-amber-400 font-bold mt-0.5">✓</span>
-                            <div>
-                                <div class="font-semibold text-white print-dark">Zapier Expert</div>
-                                <div class="text-xs text-slate-400 print-muted">Multi-Step API &amp; Webhook Automation</div>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-2.5">
-                            <span class="text-amber-400 font-bold mt-0.5">✓</span>
-                            <div>
-                                <div class="font-semibold text-white print-dark">QuickBooks ProAdvisor</div>
-                                <div class="text-xs text-slate-400 print-muted">Financial Reconciliation &amp; Ledger Auditing</div>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-2.5">
-                            <span class="text-amber-400 font-bold mt-0.5">✓</span>
-                            <div>
-                                <div class="font-semibold text-white print-dark">HubSpot Certified</div>
-                                <div class="text-xs text-slate-400 print-muted">CRM Lifecycle &amp; Behavioral Automation</div>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-2.5">
-                            <span class="text-amber-400 font-bold mt-0.5">✓</span>
-                            <div>
-                                <div class="font-semibold text-white print-dark">HIPAA Compliance Certified</div>
-                                <div class="text-xs text-slate-400 print-muted">Data Privacy &amp; Governance Controls</div>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-2.5">
-                            <span class="text-amber-400 font-bold mt-0.5">✓</span>
-                            <div>
-                                <div class="font-semibold text-white print-dark">OSHA Safety Training</div>
-                                <div class="text-xs text-slate-400 print-muted">Industrial &amp; Operational Safety Protocols</div>
-                            </div>
-                        </li>
-                    </ul>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">Google Analytics Certified (GA4)</div>
+                        <div class="text-slate-400 mt-0.5">Telemetry, Conversion Funnels &amp; Attribution</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">Zapier Certified Expert</div>
+                        <div class="text-slate-400 mt-0.5">Multi-Step Webhooks &amp; API Orchestration</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">QuickBooks ProAdvisor</div>
+                        <div class="text-slate-400 mt-0.5">Financial Reconciliation &amp; Controls</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">HubSpot Certified</div>
+                        <div class="text-slate-400 mt-0.5">CRM Lifecycle &amp; Inbound Analytics</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">HIPAA Compliance Certified</div>
+                        <div class="text-slate-400 mt-0.5">Healthcare &amp; PII Data Governance</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-exec-950/60 border border-slate-800 print-card">
+                        <div class="font-bold text-white print-text-dark">OSHA Safety &amp; LOTO Compliance</div>
+                        <div class="text-slate-400 mt-0.5">Industrial Operations &amp; Risk Controls</div>
+                    </div>
                 </div>
 
-                <div class="pt-4 border-t border-slate-800 space-y-2 no-print">
-                    <a href="https://www.credly.com/users/ash-devry" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-exec-800 hover:bg-exec-700 text-amber-300 text-xs font-semibold text-center block border border-slate-700 transition">
-                        Verify Badges on Credly ↗
+                <div class="pt-2 flex flex-wrap gap-3 no-print">
+                    <a href="https://www.credly.com/users/ash-devry" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 text-xs font-bold transition">
+                        Verify Credly Badges ↗
                     </a>
-                    <a href="https://www.credential.net/profile/ash-devry/wallet" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-exec-800 hover:bg-exec-700 text-slate-200 text-xs font-semibold text-center block border border-slate-700 transition">
-                        Open Credential.net Wallet ↗
+                    <a href="https://www.credential.net/profile/ash-devry/wallet" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 border border-sky-500/30 text-xs font-bold transition">
+                        Open Accredible Wallet ↗
                     </a>
                 </div>
             </div>
@@ -563,212 +448,229 @@
     </main>
 
     <!-- Architecture Inspection Modal -->
-    <div id="archModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm no-print">
-        <div class="bg-exec-900 border border-slate-700 rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-6">
-            <div class="flex items-start justify-between gap-4 border-b border-slate-800 pb-4">
+    <div id="caseModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 no-print" onclick="if(event.target === this) closeCaseModal()">
+        <div class="bg-exec-900 border border-slate-700 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl space-y-5 relative max-h-[90vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-4">
                 <div>
-                    <span id="modalSubtitle" class="text-xs font-mono font-semibold uppercase tracking-wider text-amber-400"></span>
-                    <h3 id="modalTitle" class="text-xl sm:text-2xl font-bold text-white mt-1"></h3>
+                    <span id="modalBadge" class="px-2.5 py-0.5 rounded text-xs font-mono font-bold bg-amber-400/15 text-amber-300 border border-amber-400/30">ARCHITECTURE</span>
+                    <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-white mt-2">Case Study Title</h3>
                 </div>
-                <button onclick="closeModal()" aria-label="Close modal" class="p-2 rounded-lg bg-exec-800 hover:bg-exec-700 text-slate-300">
-                    ✕
-                </button>
+                <button onclick="closeCaseModal()" class="w-8 h-8 rounded-lg bg-exec-800 hover:bg-exec-700 text-slate-300 font-bold flex items-center justify-center">✕</button>
             </div>
-            <div id="modalContent" class="space-y-5 text-sm text-slate-300 leading-relaxed"></div>
-            <div class="pt-4 border-t border-slate-800 flex justify-end">
-                <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-exec-950 font-bold text-xs transition">
-                    Close System Architecture
-                </button>
+
+            <!-- 4-Stage Visual Pipeline Diagram -->
+            <div class="bg-exec-950 border border-slate-800 rounded-xl p-4">
+                <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-3">4-Stage Data &amp; Control Flow</div>
+                <div id="modalStages" class="grid grid-cols-1 sm:grid-cols-4 gap-2.5"></div>
             </div>
+
+            <div class="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                <div>
+                    <span class="font-bold text-white">Operational Problem: </span>
+                    <span id="modalProblem"></span>
+                </div>
+                <div>
+                    <span class="font-bold text-white">Engineering Solution: </span>
+                    <span id="modalSolution"></span>
+                </div>
+                <div>
+                    <span class="font-bold text-emerald-400">Verified Outcome: </span>
+                    <span id="modalOutcome" class="text-emerald-300 font-medium"></span>
+                </div>
+            </div>
+
+            <div id="modalTags" class="flex flex-wrap gap-2 pt-2 border-t border-slate-800"></div>
         </div>
     </div>
 
     <script>
-        const caseStudiesData = [
+        const caseStudies = [
             {
-                id: 'crm-pipeline',
+                id: 'c1',
                 category: 'pipelines',
-                categoryName: 'Data Pipelines',
-                org: 'iSuite, LLC • Mar 2026 – Present',
-                title: 'Enterprise Spreadsheet-to-CRM Data Pipeline',
-                impact: '~98% Apex Test Coverage • Silent Cutover Bug Prevented',
-                summary: 'Architected an automated pipeline syncing structured cloud estimating datasets into enterprise CRM opportunities using TypeScript (Office Scripts), Apex, Power Automate, and custom JSON payloads.',
-                stack: ['TypeScript', 'Salesforce Apex', 'Power Automate', 'SQL Validation', 'GitHub Actions'],
-                diagram: {
-                    source: 'Cloud Estimating Workbooks (Structured Tabular Schema)',
-                    transform: 'TypeScript Office Scripts → JSON Payload → Power Automate → Apex Trigger (~98% Test Coverage)',
-                    output: 'Enterprise CRM Opportunity Records + SQL Validation Assertions',
-                    impact: 'Zero-touch sync, GitHub Actions CI/CD, release-tagged rollbacks & pre-cutover security fix'
-                },
-                problem: 'Manual transcription of commercial mechanical estimate totals from cloud estimating workbooks into enterprise CRM opportunities introduced reconciliation lag, version drift, and manual entry risk.',
-                flow: [
-                    '1. Extraction & Serialization: TypeScript Office Scripts validate workbook fields and emit deterministic JSON payloads.',
-                    '2. Orchestration: Power Automate routes authenticated payloads with structured error handling.',
-                    '3. Persistence & Guardrails: Enterprise CRM Apex triggers upsert Opportunity records while handling mixed-DML constraints, picklist API alignment, and null assertions (~98% test coverage).',
-                    '4. Pre-Cutover Discovery & Release Governance: Authored a cross-tenant discovery brief prior to go-live that uncovered a misconfigured test-bypass permission rule silently disabling a live production flow; shipped with SQL validation queries, GitHub Actions CI/CD, sandbox test plans, and release-tagged rollbacks.'
-                ]
+                badge: 'PRODUCTION DATA PIPELINE',
+                metric: '~98% Test Coverage',
+                title: 'Cloud Workbook-to-CRM Synchronization Pipeline',
+                summary: 'End-to-end automated pipeline syncing structured estimating workbooks into enterprise CRM opportunities with CI/CD validation and rollback safety.',
+                stages: [
+                    { step: '01 INGEST', label: 'TypeScript Office Script extracts normalized JSON payload' },
+                    { step: '02 TRANSPORT', label: 'Power Automate webhook with schema & auth checks' },
+                    { step: '03 UPSERT', label: 'Apex transactional service & SQL/SOQL reconciliation' },
+                    { step: '04 GUARDRAIL', label: 'GitHub Actions CI (~98% coverage) & tagged rollback' }
+                ],
+                problem: 'Manual re-entry of multi-line estimating workbooks into CRM opportunities introduced latency, field drift, and silent automation failures.',
+                solution: 'Built a deterministic Office Script → Power Automate → Apex pipeline with transactional upsert logic, pre-cutover permission-set auditing, and automated test suites.',
+                outcome: 'Eliminated manual CRM entry, uncovered a silent production permission-set bypass prior to cutover, and shipped with ~98% Apex test coverage.',
+                tags: ['TypeScript', 'Apex', 'Power Automate', 'JSON', 'SOQL/SQL', 'GitHub Actions CI']
             },
             {
-                id: 'bid-adapter',
+                id: 'c2',
                 category: 'ai',
-                categoryName: 'Multi-Model AI',
-                org: 'iSuite, LLC • Mar 2026 – Present',
-                title: 'Adapter-Based Bid Form Automation Pipeline',
-                impact: 'Normalized 4-Tier Composite Join Key • Cost/Margin Isolation',
-                summary: 'Designed a normalized 4-tier composite join key and adapter-based multi-model AI pipeline (Claude Code, OpenAI Codex) mapping internal estimating datasets into disparate external contractor schemas.',
-                stack: ['Claude Code', 'OpenAI Codex', 'Canonical Schema', 'Python', 'Output Isolation'],
-                diagram: {
-                    source: 'Internal Estimating Datasets (Cost, Margin & Sell Schedules)',
-                    transform: '4-Tier Composite Join Key + Modular Contractor Adapters (Claude Code & OpenAI Codex)',
-                    output: 'Client-Facing Bid Forms (Sell Price Only) vs. Internal Audit Copy',
-                    impact: 'Eliminated brittle cell hardcoding & enforced strict internal margin isolation'
-                },
-                problem: 'Estimating teams needed to map internal estimate schedules into dozens of incompatible external contractor bid forms while ensuring confidential internal cost and margin data never leaked into client deliverables.',
-                flow: [
-                    '1. Normalized 4-Tier Composite Join Key: Structured internal estimate lines around a hierarchical 4-tier composite key (with optional phase prefix) so modular contractor adapters join reliably without brittle cell hardcoding.',
-                    '2. Multi-Model Engineering Workflow: Leveraged Claude Code for architectural planning and adapter design alongside OpenAI Codex for rapid script generation and edge-case validation.',
-                    '3. Strict Output-Integrity Separation: Programmatically enforced separation between client-facing outputs (sell price only) and internal audit workbooks (cost, markup, and sell).'
-                ]
+                badge: 'MULTI-MODEL AI & SCHEMA ADAPTER',
+                metric: 'Zero Cost-Leakage Isolation',
+                title: 'Composite-Key Adapter Pipeline for Partner Schemas',
+                summary: 'Multi-model AI workflow (Claude Code & OpenAI Codex) transforming internal estimating datasets into disparate external partner templates.',
+                stages: [
+                    { step: '01 NORMALIZE', label: '4-tier canonical composite join key generation' },
+                    { step: '02 TRANSFORM', label: 'Adapter mapping via Claude Code & OpenAI Codex' },
+                    { step: '03 ISOLATE', label: 'Strict separation of internal cost vs. client pricing' },
+                    { step: '04 VERIFY', label: 'Automated cell-level & sum-reconciliation checks' }
+                ],
+                problem: 'External partner bid templates varied wildly in layout and granularity, risking formula corruption or accidental exposure of internal cost/margin fields.',
+                solution: 'Engineered a canonical 4-tier composite key and adapter-based multi-model AI transformation workflow governed by deterministic post-generation assertions.',
+                outcome: 'Cut multi-format template population time by >75% while enforcing 100% isolation between confidential cost structures and client-facing outputs.',
+                tags: ['Claude Code', 'OpenAI Codex', 'Python', 'Schema Normalization', 'Data Governance']
             },
             {
-                id: 'forensic-xml',
-                category: 'qa',
-                categoryName: 'Forensic QA & Schema',
-                org: 'iSuite, LLC • Mar 2026 – Present',
-                title: 'Forensic Workbook Reconciliation & XML-Level Repair',
-                impact: '6-Figure Shortfall Caught • 1,800+ Hierarchical Named Ranges',
-                summary: 'Executed cross-workbook forensic reconciliation across seven commercial mechanical bid datasets (10-step cell-level migration), surfacing a six-figure scope shortfall and negative-value formula bug.',
-                stack: ['Forensic Data QA', 'Direct XML Repair', 'Excel LAMBDA', 'Git Version Control'],
-                diagram: {
-                    source: '7 Linked Commercial Mechanical Bid Datasets & 63-Tab Master Template',
-                    transform: '10-Step Cell-Level Crosswalk + 1,800+ Hierarchical Named Ranges + Direct XML Patch',
-                    output: 'Recalculated, Version-Controlled Production Bid Models',
-                    impact: 'Caught 6-figure scope shortfall & invalid negative-value formula bug pre-submission'
-                },
-                problem: 'Seven linked commercial mechanical bid workbooks contained divergent formulas and frozen lookup regressions ahead of a high-stakes bid submission deadline.',
-                flow: [
-                    '1. Cross-Workbook Forensic Reconciliation: Built sheet-by-sheet crosswalks and a 10-step cell-level migration sequence across all seven datasets, catching a six-figure scope shortfall and a formula bug generating invalid negative values prior to submission.',
-                    '2. Large-Scale Schema Standardization: Applied a uniform hierarchical named-range convention (1,800+ named ranges) across a 63-tab master workbook architecture and migrated three legacy project datasets.',
-                    '3. Direct XML-Level Repair: Diagnosed lookup formulas frozen into static error literals and repaired the underlying XML definitions directly inside the workbook archive under Git version control.'
-                ]
+                id: 'c3',
+                category: 'auditing',
+                badge: 'FORENSIC DATA AUDITING & XML REPAIR',
+                metric: '6-Figure Shortfall Caught',
+                title: 'Multi-Workbook Forensic Reconciliation & XML Repair',
+                summary: 'Cross-workbook audit across seven linked commercial models and direct XML-level formula recovery under Git version control.',
+                stages: [
+                    { step: '01 EXTRACT', label: 'Programmatic inventory of 1,828 named ranges (63 tabs)' },
+                    { step: '02 RECONCILE', label: '10-step cell-level audit across 7 linked workbooks' },
+                    { step: '03 REPAIR', label: 'Direct XML inspection & frozen lookup regression fix' },
+                    { step: '04 STANDARDIZE', label: 'Git-tracked uniform naming convention rollout' }
+                ],
+                problem: 'Legacy workbooks accumulated ~1,700+ inconsistent named ranges, silent lookup freezes, and cross-sheet formula bugs producing invalid negative values.',
+                solution: 'Performed systematic cross-workbook reconciliation, standardized 63 tabs under a uniform naming schema, and repaired corrupted workbook XML directly under Git.',
+                outcome: 'Surfaced a six-figure scope shortfall and an invalid negative-value bug prior to live submission, protecting margin and bid integrity.',
+                tags: ['Forensic Auditing', 'XML Repair', 'Git Version Control', 'Advanced Excel / LAMBDA', 'Data Integrity']
             },
             {
-                id: 'spec-context',
+                id: 'c4',
                 category: 'ai',
-                categoryName: 'Multi-Model AI',
-                org: 'iSuite, LLC • Mar 2026 – Present',
-                title: 'Multi-Model AI Specification Extraction & Context Architecture',
-                impact: 'Automated Spec Matrices • Persistent Engineering Context',
-                summary: 'Built a Python + AI pipeline (Claude, OpenAI Codex, Google Gemini) converting unstructured technical specification documents into structured analytical matrices, paired with persistent Markdown project-context architecture.',
-                stack: ['Python', 'Claude & Claude Code', 'OpenAI Codex', 'Google Gemini', 'Markdown Context'],
-                diagram: {
-                    source: 'Unstructured Multi-Hundred-Page Technical Specification Documents',
-                    transform: 'Python Ingestion + Multi-Model AI Pipeline (Claude, Codex, Gemini) + Markdown Context Layer',
-                    output: 'Structured Analytical Requirement Matrices & Executive Summaries',
-                    impact: 'Replaced hours of manual spec review with deterministic, repeatable extraction'
-                },
-                problem: 'Reviewing dense technical specification documents manually took hours per bid and lacked persistent architectural context across AI-assisted engineering sessions.',
-                flow: [
-                    '1. Automated Specification Extraction: Built a Python pipeline orchestrating Claude, OpenAI Codex, and Google Gemini to parse unstructured technical specification documents into structured requirement matrices and executive summaries.',
-                    '2. Persistent Markdown Context Architecture: Engineered a repository-level Markdown project-context layer encoding schemas, naming conventions, folder structures, and validation rules so every AI session begins with verified production context.',
-                    '3. Verification-First Guardrails: Enforced read-before-write checks against actual file and system state prior to generating deliverables.'
-                ]
+                badge: 'AGENTIC CONTEXT ARCHITECTURE',
+                metric: 'Deterministic Spec Matrices',
+                title: 'Multi-Model Specification-to-Matrix Engineering Workflow',
+                summary: 'Python and multi-model AI pipeline (Claude Code, OpenAI Codex, Google Gemini) converting unstructured technical specs into structured analytical tables.',
+                stages: [
+                    { step: '01 CONTEXT', label: 'Versioned CLAUDE.md engineering rules & schema defs' },
+                    { step: '02 PARSE', label: 'Python ingestion of unstructured technical documents' },
+                    { step: '03 SYNTHESIZE', label: 'Multi-model extraction (Claude Code, Codex, Gemini)' },
+                    { step: '04 VALIDATE', label: 'Structured matrix output with completeness checks' }
+                ],
+                problem: 'Unstructured engineering specification documents required hours of manual cross-referencing to build scope compliance matrices.',
+                solution: 'Combined Python document parsers with a persistent CLAUDE.md context architecture and multi-model cross-checking across Claude Code, Codex, and Gemini.',
+                outcome: 'Transformed multi-hour manual spec reviews into repeatable, auditable analytical matrices with traceable source citations.',
+                tags: ['Claude & Claude Code', 'OpenAI Codex', 'Google Gemini', 'Python', 'CLAUDE.md']
             },
             {
-                id: 'federal-ab',
+                id: 'c5',
                 category: 'analytics',
-                categoryName: 'Experimentation & Analytics',
-                org: 'Federal Government Contracting Program • Jun 2021 – Oct 2022',
-                title: 'Federal Program Analytics Automation & A/B Experimentation',
-                impact: '-80% Reporting Time • +30% Engagement • +35–45% Organic Traffic',
-                summary: 'Built custom Apps Script automated reporting pipelines across 9 federal contracts (cutting manual reporting time by 80%) and executed structured A/B testing protocols under federal compliance guidelines.',
-                stack: ['A/B Testing', 'Google Apps Script', 'Statistical Analysis', 'Federal Compliance'],
-                diagram: {
-                    source: 'Multi-Platform Telemetry Across 9 Federal Government Contracts',
-                    transform: 'Custom Apps Script Aggregation + Controlled A/B Hypothesis Testing',
-                    output: 'Real-Time Program KPI Dashboards & Validated Cohort Playbooks',
-                    impact: '80% reduction in manual reporting time, +30% engagement & +35–45% organic traffic'
-                },
-                problem: 'Multi-contract federal reporting required heavy manual aggregation across platforms while needing strict adherence to federal communication and accessibility guidelines.',
-                flow: [
-                    '1. Automated Telemetry Pipelines: Built custom Apps Script reporting workflows for real-time performance tracking across 9 federal contracts, cutting manual reporting time by 80% while improving data accuracy.',
-                    '2. Controlled A/B Experimentation: Executed structured A/B testing protocols across timing, content formats, and audience segments, driving a 30% lift in engagement and a 35–45% increase in organic traffic.',
-                    '3. Compliance Governance: Standardized review and validation workflows ensuring adherence to federal communication and security protocols.'
-                ]
+                badge: 'A/B EXPERIMENTATION & TELEMETRY',
+                metric: '+35–45% Organic Lift',
+                title: 'Federal & Growth A/B Testing + Automated Telemetry',
+                summary: 'Structured experimentation and automated Apps Script / GA4 reporting across 9 federal contracts and 30+ commercial web properties.',
+                stages: [
+                    { step: '01 INSTRUMENT', label: 'GA4, Tag Manager & Apps Script telemetry capture' },
+                    { step: '02 HYPOTHESIZE', label: 'Segmented A/B tests across format, timing & funnels' },
+                    { step: '03 AUTOMATE', label: 'Real-time cross-contract KPI aggregation pipelines' },
+                    { step: '04 OPTIMIZE', label: 'Iterative rollout of winning variants (-80% reporting time)' }
+                ],
+                problem: 'Manual multi-channel reporting consumed hours weekly while content and landing page decisions lacked controlled experimental validation.',
+                solution: 'Built automated Apps Script and GA4/Tag Manager pipelines paired with structured A/B test protocols across federal and commercial accounts.',
+                outcome: 'Cut manual reporting time by 80%, lifted engagement by 30%, increased organic traffic by 35–45%, and boosted landing page lead conversion by 35%.',
+                tags: ['A/B Testing', 'GA4 & Tag Manager', 'Apps Script', 'Statistical Analysis', 'HubSpot CRM']
             },
             {
-                id: 'fullstack-telemetry',
+                id: 'c6',
                 category: 'pipelines',
-                categoryName: 'Data Pipelines',
-                org: 'Vibrant Virtual Assistant Services, LLC • 2015 – Jun 2026',
-                title: 'Full-Stack Telemetry, Firebase Dashboards & Conversion Funnels',
-                impact: '60–80% Overhead Cut • +25–40% Conversion Lift • 99.9% Uptime',
-                summary: 'Built custom Firebase applications and automated Python/REST API reporting dashboards; deployed GA4 and Tag Manager telemetry across 30+ websites and A/B-tested legal/SaaS conversion funnels.',
-                stack: ['Python', 'Firebase', 'REST APIs', 'GA4 & Tag Manager', 'A/B Testing', 'HIPAA'],
-                diagram: {
-                    source: '30+ Web Properties, CRM Platforms & 50+ Client Operations',
-                    transform: 'Python & REST APIs + Firebase Apps + GA4/GTM Telemetry + A/B Funnel Testing',
-                    output: 'Automated Executive Dashboards & 99.9% Uptime HIPAA-Compliant Portals',
-                    impact: '60–80% operational overhead cut, +25–40% conversions & +35% legal lead gen'
-                },
-                problem: 'Growing multi-platform digital operations suffered from siloed reporting data, manual operational bottlenecks, and unoptimized conversion funnels.',
-                flow: [
-                    '1. Python & Firebase Data Systems: Built custom Firebase applications and automated reporting dashboards using Python and REST APIs across 50+ client accounts, reducing operational overhead by 60–80%.',
-                    '2. Telemetry & A/B Funnel Engineering: Deployed GA4 and Tag Manager telemetry across 30+ websites (+25–40% conversion lift) and engineered A/B-tested legal/SaaS funnels (+35% lead generation, -28% bounce rate).',
-                    '3. Enterprise Reliability & Mentorship: Deployed a secure HIPAA-compliant client portal (-45% admin overhead, 99.9% uptime), compressed onboarding from 6 weeks to 2 weeks (98% retention), and mentored 25+ technical specialists.'
-                ]
+                badge: 'FULL-STACK REPORTING & API AUTOMATION',
+                metric: '60–80% Overhead Reduction',
+                title: 'Firebase, MySQL & Python Multi-Client Data Platform',
+                summary: 'Custom Firebase data apps, MySQL/PHP membership integrations, and Python/REST API dashboards serving 50+ client accounts.',
+                stages: [
+                    { step: '01 CONNECT', label: 'REST APIs, webhooks & MySQL/Firebase event ingestion' },
+                    { step: '02 TRANSFORM', label: 'Python ETL scripts normalizing multi-source metrics' },
+                    { step: '03 STORE', label: 'Structured relational & cloud document data stores' },
+                    { step: '04 DELIVER', label: 'Automated executive dashboards & QA SOPs (98% retention)' }
+                ],
+                problem: 'Growing multi-platform operations suffered from fragmented CRM, payment, and marketing data across disconnected SaaS tools.',
+                solution: 'Architected unified Python, REST API, Firebase, and MySQL/PHP integration pipelines backed by standardized QA documentation.',
+                outcome: 'Reduced client operational overhead by 60–80%, cut onboarding timelines from 6 weeks to 2 weeks, and sustained 98% client retention.',
+                tags: ['Python', 'Firebase', 'MySQL / PHP', 'REST APIs', 'Webhooks', 'Zapier']
             }
         ];
 
-        const stackData = [
+        const stackDomains = [
             {
                 domain: 'languages',
                 title: 'Languages & Querying',
-                skills: ['Python', 'SQL', 'MySQL', 'SOQL', 'TypeScript', 'JavaScript', 'Apex', 'Apps Script', 'PHP', 'JSON', 'XML']
+                accent: 'text-amber-400',
+                skills: ['Python', 'SQL & MySQL', 'SOQL & Apex', 'TypeScript (Office Scripts)', 'JavaScript', 'Google Apps Script', 'PHP', 'JSON & XML']
             },
             {
-                domain: 'data',
-                title: 'Data Engineering & Integration',
-                skills: ['ETL/ELT Pipelines', 'Schema Normalization', 'REST APIs & Webhooks', 'Firebase', 'Forensic Data Auditing', 'Enterprise CRM (Salesforce)', 'Power Automate', 'SharePoint', 'Zapier']
-            },
-            {
-                domain: 'analytics',
-                title: 'Analytics & Experimentation',
-                skills: ['A/B Testing', 'Statistical & Risk Analysis', 'Predictive Modeling', 'Power BI', 'GA4 & Tag Manager', 'Advanced Excel LAMBDA & XML']
+                domain: 'pipelines',
+                title: 'Pipelines & Integration',
+                accent: 'text-sky-400',
+                skills: ['End-to-End ETL/ELT', 'REST APIs & Webhooks', 'Schema Normalization', 'Salesforce Flows & Triggers', 'Power Automate', 'Firebase', 'SharePoint', 'Zapier']
             },
             {
                 domain: 'ai',
                 title: 'Multi-Model AI & DevOps',
-                skills: ['Claude & Claude Code', 'OpenAI Codex', 'Google Gemini', 'Persistent Markdown Context', 'Git / GitHub Actions CI/CD', 'Linux', 'Release Tagging']
+                accent: 'text-purple-400',
+                skills: ['Claude & Claude Code', 'OpenAI Codex', 'Google Gemini', 'CLAUDE.md Context Architecture', 'Git & GitHub', 'GitHub Actions (CI/CD)', 'Linux Administration', 'Release & Rollback Plans']
+            },
+            {
+                domain: 'analytics',
+                title: 'Analytics & Experimentation',
+                accent: 'text-emerald-400',
+                skills: ['A/B Testing & CRO', 'Forensic Data Auditing', 'Statistical & Risk Analysis', 'Predictive Modeling', 'Power BI', 'Google Analytics 4 (GA4)', 'Google Tag Manager', 'Advanced Excel (LAMBDA)']
             }
         ];
 
-        function renderCases(filter = 'all') {
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastText = document.getElementById('toastText');
+            if (!toast || !toastText) return;
+            toastText.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2600);
+        }
+
+        function copyToClipboard(text, message) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast(message);
+            } catch (err) {
+                showToast('Unable to copy automatically — please copy manually');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        function renderCases(filter) {
             const grid = document.getElementById('casesGrid');
-            const items = filter === 'all' ? caseStudiesData : caseStudiesData.filter(c => c.category === filter);
+            if (!grid) return;
 
-            grid.innerHTML = items.map(c => `
-                <article class="bg-exec-900 border border-slate-800 hover:border-amber-400/60 rounded-2xl p-6 flex flex-col justify-between gap-5 transition print-card">
+            const filtered = filter === 'all' ? caseStudies : caseStudies.filter(c => c.category === filter);
+            grid.innerHTML = filtered.map(c => `
+                <article onclick="openCaseModal('${c.id}')" class="bg-exec-900 border border-slate-800 hover:border-amber-400/60 rounded-xl p-6 cursor-pointer transition group flex flex-col justify-between space-y-4 print-card">
                     <div class="space-y-3">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <span class="text-xs font-mono font-semibold uppercase tracking-wider text-amber-400 print-dark">${c.categoryName}</span>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="px-2.5 py-0.5 rounded text-[11px] font-mono font-bold bg-exec-800 text-amber-300 border border-slate-700">${c.badge}</span>
+                            <span class="text-xs font-mono font-bold text-emerald-400">${c.metric}</span>
                         </div>
-                        <div class="text-xs font-mono text-slate-400 print-muted">${c.org}</div>
-                        <h3 class="text-lg font-bold text-white leading-snug print-dark">${c.title}</h3>
-                        <div class="inline-block px-2.5 py-1 rounded-md bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-mono font-semibold print-badge">
-                            ${c.impact}
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed print-muted">${c.summary}</p>
+                        <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-amber-400 transition print-text-dark">${c.title}</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 print-text-muted leading-relaxed">${c.summary}</p>
                     </div>
-
-                    <div class="space-y-4 pt-3 border-t border-slate-800">
+                    <div class="pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
                         <div class="flex flex-wrap gap-1.5">
-                            ${c.stack.map(s => `<span class="px-2.5 py-1 rounded-md text-xs font-mono bg-exec-850 text-slate-200 border border-slate-700/80 print-badge">${s}</span>`).join('')}
+                            ${c.tags.slice(0, 3).map(t => `<span class="px-2 py-0.5 rounded text-[11px] font-mono bg-exec-950 text-slate-300 border border-slate-800">${t}</span>`).join('')}
                         </div>
-                        <button onclick="openModal('${c.id}')" class="w-full py-2.5 px-4 rounded-xl bg-exec-800 hover:bg-exec-700 text-amber-300 border border-slate-700 hover:border-amber-400/50 text-xs font-semibold transition flex items-center justify-center gap-2 no-print">
-                            <span>Inspect System Architecture</span>
-                            <span>→</span>
-                        </button>
+                        <span class="text-xs font-bold text-amber-400 group-hover:translate-x-0.5 transition whitespace-nowrap no-print">Inspect Architecture →</span>
                     </div>
                 </article>
             `).join('');
@@ -776,26 +678,52 @@
 
         function filterCases(category) {
             document.querySelectorAll('.case-filter-btn').forEach(btn => {
-                const active = btn.dataset.caseFilter === category;
+                const active = btn.getAttribute('data-filter') === category;
                 btn.className = active
-                    ? 'case-filter-btn px-3 py-2 rounded-lg text-xs font-bold bg-amber-400 text-exec-950 transition'
-                    : 'case-filter-btn px-3 py-2 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition';
+                    ? 'case-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-exec-950 transition'
+                    : 'case-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-amber-400/50 transition';
             });
             renderCases(category);
         }
 
-        function renderStack(filter = 'all') {
-            const grid = document.getElementById('stackGrid');
-            const items = filter === 'all' ? stackData : stackData.filter(s => s.domain === filter);
-            grid.className = filter === 'all'
-                ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5'
-                : 'grid grid-cols-1 gap-5';
+        function openCaseModal(id) {
+            const c = caseStudies.find(item => item.id === id);
+            if (!c) return;
 
-            grid.innerHTML = items.map(group => `
-                <div class="p-5 rounded-xl bg-exec-850/80 border border-slate-800 space-y-3 print-card">
-                    <h3 class="text-xs font-mono font-bold uppercase tracking-wider text-amber-400 print-dark">${group.title}</h3>
+            document.getElementById('modalBadge').textContent = `${c.badge} • ${c.metric}`;
+            document.getElementById('modalTitle').textContent = c.title;
+            document.getElementById('modalProblem').textContent = c.problem;
+            document.getElementById('modalSolution').textContent = c.solution;
+            document.getElementById('modalOutcome').textContent = c.outcome;
+
+            document.getElementById('modalStages').innerHTML = c.stages.map(s => `
+                <div class="p-3 rounded-lg bg-exec-900 border border-slate-800">
+                    <div class="text-[10px] font-mono font-bold text-amber-400">${s.step}</div>
+                    <div class="text-xs text-slate-200 mt-1 leading-snug">${s.label}</div>
+                </div>
+            `).join('');
+
+            document.getElementById('modalTags').innerHTML = c.tags.map(t => `
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-exec-950 text-sky-300 border border-slate-800">${t}</span>
+            `).join('');
+
+            document.getElementById('caseModal').classList.remove('hidden');
+        }
+
+        function closeCaseModal() {
+            document.getElementById('caseModal').classList.add('hidden');
+        }
+
+        function renderStack(domainFilter) {
+            const grid = document.getElementById('stackGrid');
+            if (!grid) return;
+
+            const filtered = domainFilter === 'all' ? stackDomains : stackDomains.filter(d => d.domain === domainFilter);
+            grid.innerHTML = filtered.map(d => `
+                <div class="bg-exec-900 border border-slate-800 rounded-xl p-5 space-y-3 print-card">
+                    <h3 class="text-sm font-mono font-bold uppercase tracking-wider ${d.accent}">${d.title}</h3>
                     <div class="flex flex-wrap gap-1.5">
-                        ${group.skills.map(skill => `<span class="px-2.5 py-1 rounded-md text-xs font-mono bg-exec-900 text-slate-200 border border-slate-700/80 print-badge">${skill}</span>`).join('')}
+                        ${d.skills.map(s => `<span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-exec-950 text-slate-200 border border-slate-800">${s}</span>`).join('')}
                     </div>
                 </div>
             `).join('');
@@ -803,92 +731,12 @@
 
         function filterStack(domain) {
             document.querySelectorAll('.stack-filter-btn').forEach(btn => {
-                const active = btn.dataset.stackFilter === domain;
+                const active = btn.getAttribute('data-stack') === domain;
                 btn.className = active
-                    ? 'stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-exec-950 transition'
-                    : 'stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-850 text-slate-300 border border-slate-700 hover:border-amber-400/50 transition';
+                    ? 'stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-sky-400 text-exec-950 transition'
+                    : 'stack-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exec-900 text-slate-300 border border-slate-800 hover:border-sky-400/50 transition';
             });
             renderStack(domain);
-        }
-
-        function openModal(id) {
-            const c = caseStudiesData.find(item => item.id === id);
-            if (!c) return;
-            document.getElementById('modalSubtitle').textContent = `${c.categoryName} • ${c.org}`;
-            document.getElementById('modalTitle').textContent = c.title;
-            document.getElementById('modalContent').innerHTML = `
-                <!-- 4-Stage Visual Sanitized Pipeline Diagram -->
-                <div class="space-y-2">
-                    <div class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold">4-Stage System Architecture Flow</div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
-                        <div class="p-3 rounded-xl bg-exec-850 border border-slate-700">
-                            <div class="text-[10px] font-mono uppercase text-sky-400 font-bold">1. Source</div>
-                            <div class="text-xs text-slate-200 mt-1 font-medium">${c.diagram.source}</div>
-                        </div>
-                        <div class="p-3 rounded-xl bg-exec-850 border border-slate-700">
-                            <div class="text-[10px] font-mono uppercase text-amber-400 font-bold">2. Validation &amp; Transform</div>
-                            <div class="text-xs text-slate-200 mt-1 font-medium">${c.diagram.transform}</div>
-                        </div>
-                        <div class="p-3 rounded-xl bg-exec-850 border border-slate-700">
-                            <div class="text-[10px] font-mono uppercase text-purple-400 font-bold">3. Output</div>
-                            <div class="text-xs text-slate-200 mt-1 font-medium">${c.diagram.output}</div>
-                        </div>
-                        <div class="p-3 rounded-xl bg-emerald-950/30 border border-emerald-500/40">
-                            <div class="text-[10px] font-mono uppercase text-emerald-400 font-bold">4. Business Impact</div>
-                            <div class="text-xs text-emerald-200 mt-1 font-medium">${c.diagram.impact}</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="space-y-1.5">
-                    <div class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold">Operational Challenge</div>
-                    <p>${c.problem}</p>
-                </div>
-
-                <div class="space-y-2">
-                    <div class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold">Implementation &amp; Verification Details</div>
-                    <ul class="space-y-2 list-disc pl-5">
-                        ${c.flow.map(step => `<li>${step}</li>`).join('')}
-                    </ul>
-                </div>
-
-                <div class="space-y-1.5 pt-2">
-                    <div class="text-xs font-mono uppercase tracking-wider text-slate-400 font-bold">Technologies &amp; Tooling</div>
-                    <div class="flex flex-wrap gap-1.5">
-                        ${c.stack.map(s => `<span class="px-2.5 py-1 rounded text-xs font-mono bg-exec-800 text-slate-200 border border-slate-700">${s}</span>`).join('')}
-                    </div>
-                </div>
-            `;
-            const modal = document.getElementById('archModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeModal() {
-            const modal = document.getElementById('archModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        document.getElementById('archModal').addEventListener('click', (e) => {
-            if (e.target.id === 'archModal') closeModal();
-        });
-
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            document.getElementById('toastMessage').textContent = message;
-            toast.classList.remove('translate-y-20', 'opacity-0');
-            setTimeout(() => toast.classList.add('translate-y-20', 'opacity-0'), 2600);
-        }
-
-        function copyToClipboard(text, message) {
-            const el = document.createElement('textarea');
-            el.value = text;
-            document.body.appendChild(el);
-            el.select();
-            document.execCommand('copy');
-            document.body.removeChild(el);
-            showToast(message);
         }
 
         function copyATSSummary() {
@@ -896,76 +744,67 @@
 Senior Analytics & Systems Integration Engineer | Multi-Model AI Workflow Architect
 Location: Savannah, GA (Remote)
 Contact: (929) 646-2946 | ashleeg413@gmail.com
-Links: https://vibrantvas.github.io/portfolio/ | https://www.linkedin.com/in/ashmccarty/ | https://github.com/vibrantvas | https://github.com/amccarty-isuite | https://www.credly.com/users/ash-devry | https://www.credential.net/profile/ash-devry/wallet
+Links: https://vibrantvas.github.io/ | https://www.linkedin.com/in/ashmccarty/ | https://github.com/vibrantvas | https://www.credly.com/users/ash-devry | https://www.credential.net/profile/ash-devry/wallet
 
 EXECUTIVE PROFILE
-Analytics and Systems Integration Engineer with 15+ years in technical management, 20+ years in operational leadership, and a 4.00 GPA B.S. in Technical Management & Business Analytics (DeVry University, Expected June 2027; Delta Mu Delta Business Honor Society & NSLS). Specializes in production ETL/ELT data pipelines, forensic data auditing, schema normalization, controlled A/B experimentation, and multi-model AI workflows across Claude & Claude Code, OpenAI Codex, and Google Gemini.
-
-CORE TECHNICAL SKILLS
-Python, SQL, MySQL, SOQL, TypeScript (Office Scripts), JavaScript, Apex, Apps Script, PHP, JSON, XML, ETL/ELT Pipelines, REST APIs & Webhooks, Firebase, Schema Normalization, Forensic Data Auditing, Enterprise CRM (Salesforce), Power Automate, SharePoint, Zapier, A/B Testing, Statistical & Risk Analysis, Predictive Modeling, Power BI, GA4 & Tag Manager, Claude & Claude Code, OpenAI Codex, Google Gemini, Persistent Markdown Context Architecture, Git / GitHub Actions CI/CD, Linux.
-
-VERIFIED IMPACT HIGHLIGHTS
-• Shipped an automated spreadsheet-to-CRM data pipeline (TypeScript, Apex, Power Automate, JSON payloads, SQL validation) with ~98% Apex test coverage, GitHub Actions CI/CD, and release-tagged rollbacks.
-• Uncovered a misconfigured test-bypass permission rule silently disabling a live production automation flow during pre-cutover discovery.
-• Built an adapter-based multi-model AI bid-form pipeline (Claude Code, OpenAI Codex) anchored on a normalized 4-tier composite join key with strict cost/margin output isolation.
-• Executed cross-workbook forensic reconciliation across seven commercial mechanical bid datasets, catching a six-figure scope shortfall and an invalid negative-value formula bug prior to submission; standardized 1,800+ hierarchical named ranges across a 63-tab architecture and repaired lookup regressions at the XML level.
-• Built a Python + multi-model AI pipeline (Claude, OpenAI Codex, Google Gemini) converting unstructured technical specification documents into structured analytical matrices backed by persistent Markdown project context.
-• Automated performance reporting across 9 federal contracts (-80% reporting time) and executed A/B tests lifting engagement +30% and organic traffic +35–45%.`;
-            copyToClipboard(summary, 'AI/ATS Executive Summary copied to clipboard!');
+• 15+ years in technical systems integration & data architecture; 20+ years in operational leadership.
+• B.S. in Technical Management — Concentration in Business Analytics (DeVry University, Expected June 2027, 4.00 GPA, Delta Mu Delta Honor Society, NSLS).
+• Core Stack: Python, SQL, MySQL, SOQL, TypeScript (Office Scripts), Apex, Apps Script, REST APIs, Firebase, Power Automate, GA4, Power BI, Git/GitHub Actions CI/CD, Claude & Claude Code, OpenAI Codex, Google Gemini.
+• Key Outcomes: ~98% Apex test coverage on production CRM data sync; caught 6-figure scope shortfall via forensic reconciliation across 7 linked workbooks; standardized 63 tabs (~1,828 named ranges) & repaired frozen lookup XML; cut manual operational overhead by 60–80%; drove +30–45% lift via structured A/B testing.`;
+            copyToClipboard(summary, 'AI / ATS Executive Summary copied to clipboard!');
         }
 
         function copySanitizedResume() {
             const resume = `ASHLEE MCCARTY
 Savannah, GA (Remote)
 (929) 646-2946 | ashleeg413@gmail.com
-Portfolio: https://vibrantvas.github.io/portfolio/ | LinkedIn: https://www.linkedin.com/in/ashmccarty/
-GitHub: https://github.com/vibrantvas • https://github.com/amccarty-isuite
+Portfolio: https://vibrantvas.github.io/ | LinkedIn: https://www.linkedin.com/in/ashmccarty/
+GitHub: https://github.com/vibrantvas
 Credentials: https://www.credly.com/users/ash-devry • https://www.credential.net/profile/ash-devry/wallet
 
 EXECUTIVE SUMMARY
-Analytics and Systems Integration Engineer combining 15+ years of technical management, 20+ years of operational leadership, and a B.S. in Technical Management (Concentration in Business Analytics, 4.00 GPA, June 2027). Proven track record architecting production data pipelines, enforcing schema and data integrity across enterprise systems, designing controlled A/B experiments, and orchestrating multi-model AI workflows across Claude & Claude Code, OpenAI Codex, and Google Gemini to eliminate manual bottlenecks and prevent six-figure operational errors.
+Analytics and Systems Integration Engineer combining 15+ years of technical management, 20+ years of operational leadership, and a B.S. in Technical Management & Business Analytics (4.00 GPA, Expected June 2027). Proven track record architecting production data pipelines, enforcing schema and data integrity across enterprise systems, designing A/B testing and telemetry frameworks, and deploying multi-model AI workflows (Claude & Claude Code, OpenAI Codex, Google Gemini) that eliminate manual bottlenecks and prevent six-figure operational errors.
 
 TECHNICAL SKILLS
 • Languages & Querying: Python, SQL, MySQL, SOQL, TypeScript (Office Scripts), JavaScript, Apex, Apps Script, PHP, JSON, XML
-• Data Engineering & Integration: End-to-End Pipeline Architecture, REST APIs & Webhooks, Firebase, Schema Normalization, Forensic Data Auditing, Enterprise CRM (Salesforce Triggers, Flows, Permission Sets), Power Automate, SharePoint, Zapier
-• Analytics & Experimentation: A/B Testing & Conversion Optimization, Statistical & Risk Analysis, Predictive Modeling, Power BI, Google Analytics 4 (GA4) & Tag Manager, Advanced Excel (LAMBDA, Hierarchical Named Ranges at Scale)
-• Multi-Model AI & DevOps: Claude & Claude Code, OpenAI Codex, Google Gemini, Persistent Markdown Context Architecture, Git / GitHub, GitHub Actions (CI/CD), Linux Administration, Release Tagging & Rollback Plans
+• Data Engineering & Integration: End-to-End Pipeline Architecture, REST APIs & Webhooks, Firebase, Schema Normalization, Forensic Data Auditing, Salesforce (Triggers, Flows, Permission Sets), Power Automate, SharePoint, Zapier
+• Analytics & Experimentation: A/B Testing & Conversion Optimization, Statistical & Risk Analysis, Predictive Modeling, Power BI, Google Analytics 4 (GA4) & Tag Manager, Advanced Excel (LAMBDA, Named Ranges at Scale)
+• AI Workflows & DevOps: Claude & Claude Code (Agentic Engineering, CLAUDE.md Context Architecture), OpenAI Codex, Google Gemini, Git / GitHub, GitHub Actions (CI/CD), Linux Administration, Release Tagging & Rollback Plans, VS Code
 
 PROFESSIONAL EXPERIENCE
 
-iSuite, LLC (Commercial Mechanical & Construction Sector) — Remote
-Systems Integration & AI Workflow Specialist (Estimating Support Specialist) | Mar 2026 – Present
-• Enterprise Spreadsheet-to-CRM Data Pipeline: Architected and deployed an automated pipeline syncing structured cloud estimating datasets into enterprise CRM opportunities using TypeScript (Office Scripts), Apex, Power Automate, and custom JSON payloads; shipped with ~98% Apex test coverage, GitHub Actions CI/CD, SQL validation queries, sandbox test plans, and release-tagged rollback procedures.
-• Pre-Cutover Security & Governance Discovery: Authored a cross-tenant integration discovery brief ahead of production cutover, uncovering a misconfigured test-bypass permission rule silently disabling a live production automation flow.
-• Schema Architecture & Multi-Model AI Bid Pipeline: Designed a normalized 4-tier composite join key and adapter-based AI workflow (Claude Code, OpenAI Codex) transforming internal estimating datasets into disparate contractor schemas while enforcing strict output separation between internal cost/margin data and client-facing pricing.
-• Forensic Data Auditing & Cost Avoidance: Executed cross-workbook forensic reconciliation across seven commercial mechanical bid datasets (10-step cell-level migration), surfacing a six-figure scope shortfall and a formula bug generating invalid negative values prior to submission.
-• Large-Scale Schema Standardization & XML Repair: Standardized a 63-tab workbook architecture (1,800+ hierarchical named ranges across three legacy project datasets) and repaired frozen lookup regressions via direct XML-level edits under Git version control.
-• Multi-Model AI Specification Extraction: Built a Python + AI pipeline (Claude, OpenAI Codex, Google Gemini) converting unstructured technical specification documents into structured analytical matrices, backed by a persistent Markdown project-context architecture.
+iSuite, LLC — Remote / Georgia
+Systems Integration & AI Workflow Specialist | Mar 2026 – Present
+• End-to-End Production Data Pipeline: Architected and deployed an automated integration syncing cloud-hosted estimating datasets into enterprise CRM opportunities using TypeScript (Office Scripts), Apex, Power Automate, and custom JSON payloads; shipped with ~98% Apex test coverage, GitHub Actions CI, SQL validation queries, sandbox test plans, and release-tagged rollback procedures.
+• Production Reliability & Root-Cause Discovery: Authored a cross-tenant Integration Discovery Brief ahead of production cutover, uncovering a permanently assigned test-bypass permission set silently disabling a live production automation flow.
+• Schema Architecture & Data Integrity: Designed a normalized 4-tier composite join key and adapter-based multi-model AI workflow (Claude Code & OpenAI Codex) transforming internal datasets into disparate partner schemas while enforcing strict output isolation between internal cost structures and client-facing pricing.
+• Forensic Data Auditing & Cost Avoidance: Executed cross-workbook forensic reconciliation across seven linked commercial estimating workbooks (10-step cell-level migration), surfacing a six-figure scope shortfall and a formula bug generating invalid negative values prior to submission.
+• Large-Scale Schema Standardization & XML Repair: Standardized a 63-tab workbook architecture (~1,828 named ranges under a uniform naming convention), migrated three legacy project datasets (~1,670–1,778 fields each), and repaired a frozen lookup regression via direct XML-level edits under Git version control.
+• Multi-Model AI Automation: Built Python and agentic workflows leveraging Claude Code, OpenAI Codex, and Google Gemini to convert unstructured technical specifications into structured analytical matrices, backed by a persistent CLAUDE.md engineering context repository.
 
 Vibrant Virtual Assistant Services, LLC — Remote
 Technical Founder & CEO | 2015 – Jun 2026
-• Automated Data & Reporting Pipelines: Built custom Firebase applications and automated reporting dashboards using Python, REST APIs, and cloud spreadsheet APIs across 50+ client accounts, reducing operational overhead by 60–80%.
-• Web Analytics & Conversion Engineering: Implemented Google Analytics 4 and Tag Manager telemetry across 30+ websites, delivering data-driven optimization recommendations that lifted client conversion rates by 25–40%.
+• Automated Data & Reporting Pipelines: Built custom Firebase applications and automated reporting dashboards using Python, REST APIs, and the Google Sheets API; architected workflow automations across 50+ client accounts that reduced operational overhead by 60–80%.
+• Web Analytics & Conversion Engineering: Implemented Google Analytics 4 and Tag Manager tracking across 30+ websites, delivering data-driven optimization recommendations that lifted client conversion rates by 25–40%.
 • Operational QA & Technical Mentorship: Established QA protocols and technical documentation cutting onboarding time from 6 weeks to 2 weeks (98% client retention); mentored 25+ technical specialists in Python, APIs, and automation while managing full P&L financial modeling.
 
-Boutique Legal Practice — Remote
-Technical Web & Growth Analytics Consultant | 2025 – 2026
-• Experimentation & Funnel Telemetry: Engineered HTML/CSS/JavaScript landing pages with controlled A/B testing protocols (+35% lead generation, -28% bounce rate) integrated with GA4, Tag Manager, HubSpot CRM, and email API behavioral segmentation.
-• System Reliability & Security: Deployed a secure client portal cutting administrative overhead by 45% while maintaining 99.9% uptime, automated backups, and HIPAA compliance.
-
-Digital Education & Membership Platform — Remote
+Heart, Soul, Hustle — Remote
 Technical Operations Manager & Developer Mentor | Aug 2020 – Aug 2023
-• Full-Stack Platform & Database Engineering: Led technical architecture for a 500+ member platform integrating front-end user interfaces with MySQL/PHP backends (+40% UX engagement metrics).
-• API Integration & Mentorship: Built Python/webhook automation pipelines, authored advertising API integration guides driving 25–50% campaign performance gains, and mentored 8 technical specialists.
+• Full-Stack Platform & Database Engineering: Led technical implementation for a 500+ member digital platform integrating front-end interfaces with MySQL/PHP backends, improving user experience metrics by 40% and reducing support volume.
+• API Automation & Analytics Enablement: Built automated workflows via Python, webhooks, and Zapier; authored API integration guides for paid acquisition and email platforms that helped members improve campaign performance by 25–50%; mentored 8 technical team members.
 
-Federal Government Contracting Program — Remote
+Federal Contracting Digital Operations — Remote
 Analytics & Digital Strategy Specialist | Jun 2021 – Oct 2022
-• Automated Reporting Across 9 Federal Contracts: Built custom Apps Script automated reporting pipelines for real-time tracking across 9 federal contracts, cutting manual reporting time by 80% while maintaining federal compliance guidelines.
-• A/B Testing & Growth: Executed structured A/B testing protocols across timing, formats, and audience segments, lifting engagement by 30% and organic traffic by 35–45%.
+• Automated Analytics Reporting: Developed custom Google Sheets automation via Apps Script for real-time performance tracking across 9 federal contracts, cutting manual reporting time by 80% while improving data accuracy.
+• A/B Testing & Growth: Executed structured A/B testing across timing, formats, and audience segments, driving a 30% lift in engagement and a 35–45% increase in organic traffic under federal compliance guidelines.
 
-Prior Industrial Operations & Systems Analysis
-Nucor Steel • Yale Carolinas • WingFan LP • All American Forklift & Hydraulics
-• Managed enterprise inventory/warranty database operations, AutoCAD safety layouts, Excel tracking systems, and financial/operational controls across manufacturing and industrial service teams (supervising up to 15 professionals, managing $50K+/mo gross profit operations, and reducing accounts receivable aging from 90–120+ days to 30–60 days).
+Legal Practice Growth Consulting — Remote
+Technical Web & Growth Analytics Consultant | 2025 – 2026
+• Experimentation & Funnel Telemetry: Engineered HTML/CSS/JavaScript landing pages with A/B testing protocols (+35% lead generation, -28% bounce rate) and integrated GA4, Tag Manager, HubSpot CRM, and behavioral email segmentation APIs.
+• System Reliability & Security: Deployed a secure client portal cutting administrative overhead by 45% and maintained 99.9% uptime with automated backups, monitoring, and HIPAA compliance.
+
+Early Career — Industrial Operations & Systems Analysis
+• Industrial & Manufacturing Operations: Managed enterprise database operations, AutoCAD safety layouts, Excel tracking systems, and financial/operational controls across manufacturing and industrial service teams (supervising up to 15 staff, managing $50K+ monthly gross profit operations, and reducing accounts receivable aging from 90–120+ days to 30–60 days).
 
 EDUCATION
 Bachelor of Science in Technical Management — Concentration in Business Analytics
@@ -980,6 +819,10 @@ CERTIFICATIONS
 Google Analytics Certified (GA4) • Zapier Expert • QuickBooks ProAdvisor • HubSpot Certified • HIPAA Compliance Certified • OSHA Safety Training`;
             copyToClipboard(resume, 'Sanitized Resume copied to clipboard!');
         }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeCaseModal();
+        });
 
         document.addEventListener('DOMContentLoaded', () => {
             renderCases('all');
